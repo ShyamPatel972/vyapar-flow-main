@@ -1,0 +1,10 @@
+node_modules/
+dist/
+*.db
+*.db-shm
+*.db-wal
+coverage/
+.env
+.env.local
+.env.production
+.env.test
